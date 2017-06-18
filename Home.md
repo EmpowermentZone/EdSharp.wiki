@@ -1,4 +1,4 @@
-Welcome to the EdSharp wiki!
+# Welcome to the EdSharp wiki!
 Please feel free to contribute and share your tips and tricks.  
 ## Quick Links:
 [EdSharp Github Page](https://github.com/EmpowermentZone/EdSharp)  
